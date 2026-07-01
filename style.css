@@ -1,0 +1,354 @@
+*{
+     font-family: "Playpen Sans Hebrew", cursive;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Hebrew:wght@100..800&display=swap');
+body{
+ margin: 0;
+ overflow-x: hidden;
+
+    display: flex;
+
+    justify-content: center;
+
+   align-items: flex-start;
+
+    min-height: 100vh;
+
+    background-color: rgb(255, 255, 255);
+
+    transition: background-color 0.4s ease;
+
+}
+
+img{
+
+   position: absolute;
+
+    width: 210em;
+
+    height: 15em;
+
+    bottom: 25em;
+
+}
+
+.type{
+
+    background-color: rgb(212, 212, 212);
+
+}
+
+h1{
+
+    color: rgb(255, 255, 255);
+
+    position: absolute;
+
+     margin-bottom: 5.2em;
+
+     font-size: 6em;
+
+}
+
+.type{
+
+    width: 50em;
+
+    width: 50em;
+
+    background-color:   rgb(31, 28, 71);
+
+    width: 50em;
+
+    margin-bottom: 12em;
+
+    height: 5em;
+
+  position: absolute;
+  margin-top: 12em;
+
+    border-radius: 1.5em;
+
+}
+
+
+
+#bord{
+
+    background-color: rgb(18, 18, 49);
+
+    width: 40em;
+
+    min-height: 20em;
+
+    margin-left: -10.5em;
+
+    margin-top: 19em;
+
+    border-radius: 1.5em;
+
+}
+
+.low{
+    background-color: #303061;
+    width: 10em;
+    position: absolute;
+    height: 20em;
+    margin-top: 19em;
+    border-radius: 1em;
+    display: flex;
+    align-items: center;
+flex-direction: column;
+    gap: 0.75em;
+    padding: 0.75em 1em;
+    box-sizing: border-box;
+    margin-left: 41em;
+}
+
+input[type= text]{
+
+    background-color: rgb(103, 103, 153);
+
+    outline: none;
+
+    border: none;
+
+    color: #ffffff;
+
+    border-radius: 0.5em;
+
+    width: 19em;
+
+    height: 1.8em;
+
+    margin-top: 0.3em;
+
+    margin-left: 0.2em;
+
+    font-size: 2em;
+
+}
+
+input::placeholder{
+
+    color: #ffffff;
+
+}
+
+button{
+    position: absolute;
+    border: none;
+    outline: none;
+    border-radius: 0.3em;
+    padding: 0 1rem;
+    min-width: 8em;
+    height: 2.4em;
+    margin-top: 0.9em;
+    margin-left: 0.4em;
+    font-size: 1.2em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    white-space: nowrap;
+    background-color: rgb(74, 74, 119);
+    color: #a7a6d4;
+}
+
+button:hover{
+    background-color:  rgb(5, 5, 19);
+
+}
+
+#m{
+
+   width: 3.5em;
+
+   height: 3.5em;
+
+  margin-left: 40em;
+
+  margin-bottom: 5em;
+
+transform: scale(0.8);
+
+}
+
+#m:hover{
+
+    background-color: #ffffff66;
+
+     backdrop-filter: blur(8px);
+
+    border-radius: 30em;
+
+}
+
+
+
+.d1v{
+display: flex;
+flex-direction: row;
+    justify-content: flex-start;
+    background-color: #a7a6d4;
+
+     width: 37em;
+
+    height: 3.4em;
+
+    border-radius: 1em;
+
+    margin-top: 1em;
+
+    margin-left: 1em;
+
+}
+
+.check {
+
+
+
+
+ 
+
+  /* Create the custom circle container */
+
+  width: 40px;
+
+  height: 40px;
+
+margin-bottom: 0.8em;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  appearance: none;
+    -webkit-appearance: none;
+
+  /* Center the checkmark inside the circle */
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  transition: all 0.2s ease;
+
+  background-color: #484879;
+
+  border: 2px rgb(14, 8, 48) solid;
+
+  margin-left: 1em;
+
+}
+
+
+
+.check:checked{
+
+    background-image: url(kk.jpg);
+
+    background-repeat: no-repeat;
+
+}
+
+
+
+.check:checked::after {
+
+  content: "\2713"; /* Unicode character for a checkmark (yes sign) */
+
+  color: white;     /* Color of the checkmark */
+
+  font-size: 24px;  /* Size of the checkmark */
+
+  font-weight: bold;
+
+  opacity: 1;
+
+  position: absolute;
+
+}
+
+.task{
+margin-bottom: 3em;
+    font-size: 3.5em;
+
+    color: #ffffff;
+  margin-left: 0.2em;
+    overflow-wrap: break-word;
+     font-size: 2em;
+
+}
+
+
+
+.check:checked ~ .task {
+
+  text-decoration: line-through;
+
+  color: rgba(42, 38, 63, 0.5); /* Optional: dims the text color slightly */
+
+}
+
+#s{
+
+     width: 3.5em;
+
+   height: 3.5em;
+
+  margin-left: 40em;
+
+  margin-bottom: 5em;
+
+  display: none;
+
+  transform: scale(0.8);
+
+    cursor: pointer;
+
+}
+
+#s:hover{
+
+    background-color: #ffffff66;
+
+     backdrop-filter: blur(8px);
+
+    border-radius: 30em;
+
+}
+
+#m, #s {
+
+    position: absolute; /* Sits them right on top of each other */
+
+    transition: opacity 0.5s ease, transform 0.5s ease;
+
+    cursor: pointer;
+
+} 
+
+
+.bn{
+    background-color: #303061;
+    color: #ffffff;
+    position: static;
+    margin: 0;
+    width: auto;
+  margin-top: 0.5em;
+    height: auto;
+    gap: 2em;
+}
+.bn:hover{
+    background-color: #15152e;
+}
+p{
+    color: rgb(193, 182, 231);
+    font-size: 1.2em;
+}

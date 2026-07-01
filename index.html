@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+<body>
+    
+ 
+    <img src="back.jpg">
+    <img src="crescent.png" id="m">
+    <img src="sun.png" id="s">
+     <h1><strong> To-Do</strong></h1>
+    
+      
+      
+    <div class="type">
+        <input type="text" id="type" placeholder="Craft your tasks">
+        <button onclick="Add()" class="btn">Add Task</button>
+    </div>
+    <div id="bord">
+       
+    </div>
+    <div class="low">
+        <p> <strong><span id="items"> 0</span> tasks</strong> </p>
+         <button onclick="sit('done')" class="bn">Done</button>
+          <button onclick="sit('not')" class="bn">Un-Done</button>
+           <button onclick="sit('clear')" class="bn">Clear Done </button>
+            <button onclick="sit('all')" class="bn">Show All</button>
+    </div>
+    <script src="jv.js"></script>
+</body>
+</html>
